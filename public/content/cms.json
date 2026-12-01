@@ -326,6 +326,26 @@
         "featured": false,
         "published": true,
         "order": 3
+      },
+      {
+        "id": "p1796145608301",
+        "title": "new",
+        "shortDescription": "",
+        "fullDescription": "",
+        "category": "content",
+        "type": "",
+        "image": "",
+        "imageAlt": "",
+        "gallery": [],
+        "tags": [],
+        "technologies": [],
+        "liveUrl": "",
+        "githubUrl": "",
+        "client": "",
+        "date": "",
+        "featured": false,
+        "published": true,
+        "order": 4
       }
     ]
   },
