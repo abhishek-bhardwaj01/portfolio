@@ -353,6 +353,32 @@
         "featured": false,
         "published": true,
         "order": 4
+      },
+      {
+        "id": "p1796148423294",
+        "title": "PlayIQ – Interactive Kids Learning Platform Website Design",
+        "shortDescription": "",
+        "fullDescription": "PlayIQ is a playful digital learning platform concept designed to make education enjoyable and engaging for children through interactive activities, expert-led classes, and skill-building challenges.\n\nThe website features a warm cream-and-orange visual identity, playful illustrations, child-friendly typography, and engaging visual elements. Its design focuses on creating a welcoming learning environment where children can explore educational programs while parents and schools can discover suitable learning opportunities.\n\nThe overall experience emphasizes creativity, joyful learning, accessibility, and an engaging user interface for young learners.\n\nKey Features\n\nPlayful and child-friendly website design\n\nWarm cream-and-orange color palette\n\nEngaging hero section with educational illustrations\n\nInteractive-style navigation and CTA buttons\n\nDedicated programs and skill tracks navigation\n\nLearning solutions for children\n\nSeparate navigation for parents and schools\n\nCreative educational graphics and visual elements\n\nClean typography and structured layouts\n\nUser-friendly interface and responsive design\n\n",
+        "category": "uiux",
+        "type": "",
+        "image": "/images/playiq-joyful-learning-for-every-child-1796148435610.png",
+        "imageAlt": "",
+        "gallery": [
+          "/images/screenshot-17-1796148601449.png",
+          "/images/screenshot-17-1796148653790.png",
+          "/images/screenshot-16-1796148667600.png"
+        ],
+        "tags": [
+          "UI/UX Design · EdTech Website Design · Kids Learning Platform · Website Design · Creative Illustrations · Visual Hierarchy · Responsive Layout"
+        ],
+        "technologies": [],
+        "liveUrl": "",
+        "githubUrl": "",
+        "client": "",
+        "date": "",
+        "featured": false,
+        "published": true,
+        "order": 5
       }
     ]
   },
