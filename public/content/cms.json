@@ -327,6 +327,32 @@
         "featured": false,
         "published": true,
         "order": 3
+      },
+      {
+        "id": "p1796147692556",
+        "title": "Paylix – Digital Payment & Finance Platform Website Design",
+        "shortDescription": "",
+        "fullDescription": "Paylix is a modern financial technology website concept designed to help businesses manage, track, and automate their payment operations through a unified digital platform.\n\nThe website features a clean light-blue and white visual identity, modern typography, financial illustrations, and a user-focused layout. Its design highlights payment management, transaction processing, and business financial solutions through a professional and approachable interface.\n\nThe overall experience focuses on building trust, communicating financial services clearly, and presenting a simple, modern digital payment experience.\n\nKey Features\n\nModern fintech website design\n\nClean blue-and-white visual identity\n\nProfessional hero section with prominent CTA\n\nDigital payment management showcase\n\nCredit and payment card visual elements\n\nBusiness transaction tracking and automation messaging\n\nCustomer trust and business statistics\n\nTransaction milestone highlights\n\nModern navigation and structured layout\n\nClear typography and visual hierarchy\n\nUser-friendly interface and responsive design\n\n",
+        "category": "uiux",
+        "type": "",
+        "image": "/images/modern-paylix-fintech-platform-showcase-1796147725322.png",
+        "imageAlt": "",
+        "gallery": [
+          "/images/screenshot-10-1796147740228.png",
+          "/images/screenshot-11-1796147749905.png",
+          "/images/screenshot-12-1796147770298.png"
+        ],
+        "tags": [
+          "UI/UX Design · Fintech Website Design · Payment Solutions · Website Design · Visual Hierarchy · Modern Typography · Responsive Layout"
+        ],
+        "technologies": [],
+        "liveUrl": "",
+        "githubUrl": "",
+        "client": "",
+        "date": "",
+        "featured": false,
+        "published": true,
+        "order": 4
       }
     ]
   },
