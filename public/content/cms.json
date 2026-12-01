@@ -214,6 +214,13 @@
         "slug": "content",
         "order": 4,
         "enabled": true
+      },
+      {
+        "id": "cat1796146357870",
+        "label": "New Category",
+        "slug": "new-category",
+        "order": 4,
+        "enabled": true
       }
     ],
     "items": [
@@ -221,7 +228,7 @@
         "id": "p1796145871318",
         "title": "Syntrix – Digital Agency Website Design",
         "shortDescription": "",
-        "fullDescription": "Syntrix is a modern digital agency website concept designed to showcase professional services, technical expertise, and business capabilities through a clean and engaging interface.\n\nThe website combines a professional navy-blue and white visual identity, structured layouts, modern typography, and interactive-looking UI elements to create a strong digital presence. It features dedicated sections for company information, services, technologies, client testimonials, industry solutions, blogs, and contact information.\n\nThe overall design focuses on presenting information clearly, building trust, and creating a smooth user experience.\n\nKey Features\n\n- Modern and responsive website layout\n- Clean navy-blue and white color scheme\n- Professional typography and visual hierarchy\n- Interactive-style navigation and CTA buttons\n- Dedicated service showcase cards\n- Technology stack integration display\n- Client testimonials and industry solutions\n- Blog and FAQ sections\n- Newsletter subscription and contact area\n- Consistent branding and user-friendly interface\n\nUI/UX Design · Website Design · Visual Hierarchy · Modern Typography · Component-Based Layout · Brand Consistency",
+        "fullDescription": "Syntrix is a modern digital agency website concept designed to showcase professional services, technical expertise, and business capabilities through a clean and engaging interface.\n\nThe website combines a professional navy-blue and white visual identity, structured layouts, modern typography, and interactive-looking UI elements to create a strong digital presence. It features dedicated sections for company information, services, technologies, client testimonials, industry solutions, blogs, and contact information.\n\nThe overall design focuses on presenting information clearly, building trust, and creating a smooth user experience.\n\nKey Features\n\n- Modern and responsive website layout\n- Clean navy-blue and white color scheme\n- Professional typography and visual hierarchy\n- Interactive-style navigation and CTA buttons\n- Dedicated service showcase cards\n- Technology stack integration display\n- Client testimonials and industry solutions\n- Blog and FAQ sections\n- Newsletter subscription and contact area\n- Consistent branding and user-friendly interface\n\n",
         "category": "uiux",
         "type": "",
         "image": "/images/syntrix-digital-agency-showcase-1-1796145888410.png",
@@ -231,7 +238,9 @@
           "/images/image-3-1796141102534.png",
           "/images/image-1-1796146332300.png"
         ],
-        "tags": [],
+        "tags": [
+          "UI/UX Design · Website Design · Dark Theme · Visual Storytelling · Modern Typography · Responsive Layout"
+        ],
         "technologies": [],
         "liveUrl": "",
         "githubUrl": "",
@@ -245,7 +254,7 @@
         "id": "p1796146077282",
         "title": "Astrobit – Astrology & Horoscope Website Design",
         "shortDescription": "",
-        "fullDescription": "Astrobit is a modern astrology website concept designed to help users explore zodiac insights, personalized horoscopes, and cosmic guidance through an immersive digital experience.\n\nThe website features a dark, celestial visual identity with starry backgrounds, subtle green accents, elegant typography, and carefully structured layouts. Its design creates an engaging atmosphere while presenting astrology services, horoscope plans, customer reviews, and informative content in an accessible way.\n\nThe overall experience focuses on visual storytelling, easy navigation, and a consistent cosmic-themed interface.\n\nKey Features\n\nModern dark-themed celestial website design\n\nInteractive-style zodiac sign selection\n\nQuick horoscope checking interface\n\nStep-by-step palm reading guidance\n\nAstrology and personalized horoscope services\n\nMultiple subscription and pricing plans\n\nCustomer testimonials and reviews\n\nFAQ section for common queries\n\nAstrology blog and cosmic insights\n\nNewsletter subscription and contact options\n\nConsistent starry backgrounds and green accents\n\nUI/UX Design · Website Design · Dark Theme · Visual Storytelling · Modern Typography · Responsive Layout",
+        "fullDescription": "Astrobit is a modern astrology website concept designed to help users explore zodiac insights, personalized horoscopes, and cosmic guidance through an immersive digital experience.\n\nThe website features a dark, celestial visual identity with starry backgrounds, subtle green accents, elegant typography, and carefully structured layouts. Its design creates an engaging atmosphere while presenting astrology services, horoscope plans, customer reviews, and informative content in an accessible way.\n\nThe overall experience focuses on visual storytelling, easy navigation, and a consistent cosmic-themed interface.\n\nKey Features\n\nModern dark-themed celestial website design\n\nInteractive-style zodiac sign selection\n\nQuick horoscope checking interface\n\nStep-by-step palm reading guidance\n\nAstrology and personalized horoscope services\n\nMultiple subscription and pricing plans\n\nCustomer testimonials and reviews\n\nFAQ section for common queries\n\nAstrology blog and cosmic insights\n\nNewsletter subscription and contact options\n\nConsistent starry backgrounds and green accents\n\n",
         "category": "uiux",
         "type": "",
         "image": "/images/astrobit-cosmic-website-design-1796146115309.png",
@@ -255,7 +264,9 @@
           "/images/screenshot-3-1796146157064.png",
           "/images/screenshot-4-1796146180931.png"
         ],
-        "tags": [],
+        "tags": [
+          "UI/UX Design · Website Design · Dark Theme · Visual Storytelling · Modern Typography · Responsive Layout"
+        ],
         "technologies": [],
         "liveUrl": "",
         "githubUrl": "",
@@ -264,6 +275,32 @@
         "featured": false,
         "published": true,
         "order": 1
+      },
+      {
+        "id": "p1796146360275",
+        "title": "Travixo – AI-Powered Travel Planning Website Design",
+        "shortDescription": "",
+        "fullDescription": "Travixo is a modern AI-powered travel planning website concept designed to help users discover destinations, create personalized itineraries, and plan their journeys with ease.\n\nThe website combines a clean white interface with vibrant purple accents, modern typography, destination imagery, and intuitive UI elements. It presents AI-powered travel assistance through itinerary planning, budget optimization, destination discovery, and personalized travel recommendations.\n\nThe overall design focuses on simplifying travel planning while delivering an engaging, organized, and user-friendly digital experience.\n\nKey Features\n\nModern and clean travel website layout\n\nAI-powered personalized trip planning interface\n\nInteractive-style itinerary and travel schedule cards\n\nPopular destination showcase with travel imagery\n\nStep-by-step travel planning process\n\nSmart itinerary and budget optimization features\n\nWeather intelligence and route optimization\n\nTraveler testimonials and reviews\n\nMultiple subscription and pricing plans\n\nFAQ section for travel-related queries\n\nNewsletter subscription and contact options\n\nConsistent purple-and-white visual identity\n\nUI/UX Design · Website Design · AI Integration · Travel Platform · Modern Typography · Visual Hierarchy · Responsive Layout",
+        "category": "uiux",
+        "type": "",
+        "image": "/images/travixo-ai-travel-planning-banner-1796146541547.png",
+        "imageAlt": "",
+        "gallery": [
+          "/images/screenshot-1-1796146750700.png",
+          "/images/screenshot-2-1796146761758.png",
+          "/images/screenshot-6-1796146771937.png"
+        ],
+        "tags": [
+          "UI/UX Design · Website Design · AI Integration · Travel Platform · Modern Typography · Visual Hierarchy · Responsive Layout"
+        ],
+        "technologies": [],
+        "liveUrl": "",
+        "githubUrl": "",
+        "client": "",
+        "date": "",
+        "featured": false,
+        "published": true,
+        "order": 2
       }
     ]
   },
