@@ -404,7 +404,7 @@ export default function App() {
               {projects.map((p) => (
                 <div key={p.id} role="button" tabIndex={0} onClick={() => setSelectedProject(p)} onKeyDown={(e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); setSelectedProject(p); } }} className="group cursor-pointer overflow-hidden rounded-2xl border border-white/8 bg-[#0c1018] transition hover:border-[#8b7cff]/30">
                   <div className="aspect-[5/3] overflow-hidden bg-black/30">
-                    <img src={p.image} alt={p.imageAlt || p.title} className="h-full w-full object-contain transition duration-500 group-hover:scale-105" />
+                    <img src={p.image} alt={p.imageAlt || p.title} className="h-full w-full object-cover transition duration-500 group-hover:scale-105" />
                   </div>
                   <div className="p-4">
                     <h3 className="text-[15px] font-semibold text-white">{p.title}</h3>
