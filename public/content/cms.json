@@ -202,13 +202,6 @@
         "enabled": true
       },
       {
-        "id": "graphic",
-        "label": "Graphic",
-        "slug": "graphic",
-        "order": 2,
-        "enabled": true
-      },
-      {
         "id": "content",
         "label": "Social Media Campaign",
         "slug": "content",
