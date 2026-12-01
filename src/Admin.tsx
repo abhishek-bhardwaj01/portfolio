@@ -332,7 +332,7 @@ export default function Admin(){
             <C title="SEO">
               <F label="SEO Title"><input className={ic} value={cms.site.seoTitle} onChange={e=>patch("site",{...cms.site,seoTitle:e.target.value})}/></F>
               <F label="SEO Description"><textarea className={ic} rows={3} value={cms.site.seoDescription} onChange={e=>patch("site",{...cms.site,seoDescription:e.target.value})}/></F>
-              <ImageField label="OG Image" value={cms.site.ogImage} token={token} onChange={v=>patch("site",{...cms.site,ogImage:v})}/ >
+              <ImageField label="OG Image" value={cms.site.ogImage} token={token} onChange={v=>patch("site",{...cms.site,ogImage:v})}/>
             </C>
           )}
 
@@ -368,7 +368,7 @@ export default function Admin(){
               <F label="Headline highlight"><input className={ic} value={cms.hero.headlineHighlight} onChange={e=>patch("hero",{...cms.hero,headlineHighlight:e.target.value})}/></F>
               <F label="Headline line 2"><input className={ic} value={cms.hero.headlineLine2} onChange={e=>patch("hero",{...cms.hero,headlineLine2:e.target.value})}/></F>
               <F label="Description"><textarea className={ic} rows={3} value={cms.hero.description} onChange={e=>patch("hero",{...cms.hero,description:e.target.value})}/></F>
-              <ImageField label="Hero image" value={cms.hero.image} token={token} onChange={v=>patch("hero",{...cms.hero,image:v})}/ >
+              <ImageField label="Hero image" value={cms.hero.image} token={token} onChange={v=>patch("hero",{...cms.hero,image:v})}/>
             </C>
           )}
 
@@ -387,11 +387,11 @@ export default function Admin(){
 
           {section==="about"&&(
             <C title="About">
-              <ShowHide on={cms.about.enabled} onChange={v=>patch("about",{...cms.about,enabled:v})}/>
+              <ShowHide on={cms.about.enabled} onChange={v=>patch("about",{...cms.about,enabled:v})}/ >
               <F label="Badge"><input className={ic} value={cms.about.badge} onChange={e=>patch("about",{...cms.about,badge:e.target.value})}/></F>
               <F label="Heading"><input className={ic} value={cms.about.heading} onChange={e=>patch("about",{...cms.about,heading:e.target.value})}/></F>
               <F label="Paragraphs (one per line)"><textarea className={ic} rows={4} value={cms.about.paragraphs.join("\n")} onChange={e=>patch("about",{...cms.about,paragraphs:e.target.value.split("\n")})}/></F>
-              <ImageField label="About image" value={cms.about.image} token={token} onChange={v=>patch("about",{...cms.about,image:v})}/ >
+              <ImageField label="About image" value={cms.about.image} token={token} onChange={v=>patch("about",{...cms.about,image:v})}/>
             </C>
           )}
 
@@ -445,7 +445,7 @@ export default function Admin(){
                   <F label="Tags"><input className={ic} value={p.tags.join(", ")} onChange={e=>{const items=[...cms.projects.items];items[idx]={...p,tags:e.target.value.split(",").map(t=>t.trim()).filter(Boolean)};patch("projects",{...cms.projects,items});}}/></F>
                   <label className="flex items-center gap-2 text-sm"><input type="checkbox" checked={p.published} onChange={e=>{const items=[...cms.projects.items];items[idx]={...p,published:e.target.checked};patch("projects",{...cms.projects,items});}}/> Published</label>
                   <div className="flex gap-3">
-                    <button type="button" className="rounded-lg border border-white/15 px-3 py-1.5 text-xs text-white/80" onClick={()=>setPreviewProject({...cms.projects.items.items[idx]})}>Preview popup</button>
+                    <button type="button" className="rounded-lg border border-white/15 px-3 py-1.5 text-xs text-white/80" onClick={()=>setPreviewProject({...cms.projects.items[idx]})}>Preview popup</button>
                     <button type="button" className="text-xs text-red-400" onClick={()=>patch("projects",{...cms.projects,items:cms.projects.items.filter(x=>x.id!==p.id)})}>Remove</button>
                   </div>
                 </C>
