@@ -301,6 +301,41 @@
         "featured": false,
         "published": true,
         "order": 2
+      },
+      {
+        "id": "p1796146962251",
+        "title": "Buildora AI – AI-Powered Website Builder",
+        "shortDescription": "",
+        "fullDescription": "This project is a modern AI-powered website builder platform concept designed to help users transform their ideas into fully customized websites with the assistance of artificial intelligence.\n\nThe website features a bold black-and-red visual identity, modern typography, immersive imagery, and structured layouts. It showcases AI-powered website generation, customizable templates, design assistance, content creation, and publishing tools through an engaging digital experience.\n\nThe overall design focuses on presenting AI capabilities clearly while creating a professional and intuitive platform experience for creators, startups, and businesses.\n\nKey Features\n\nModern dark-themed SaaS website design\n\nBold black-and-red visual identity\n\nAI-powered website generation\n\nAI copywriting and design assistance\n\nCustomizable website templates\n\nVisual website editor\n\nResponsive design capabilities\n\nOne-click website publishing\n\nStep-by-step platform workflow\n\nCommunity showcase and testimonials\n\nFAQ section and consultation CTA\n\nModern feature cards and interactive-style elements\n\n",
+        "category": "uiux",
+        "type": "",
+        "image": "/images/buildora-ai-turn-ideas-into-websites-1796147234123.png",
+        "imageAlt": "",
+        "gallery": [
+          "/images/screenshot-7-1796147351309.png",
+          "/images/screenshot-8-1796147362228.png",
+          "/images/screenshot-9-1796147370094.png"
+        ],
+        "tags": [
+          "This project is a modern AI-powered website builder platform concept designed to help users transform their ideas into fully customized websites with the assistance of artificial intelligence.  The website features a bold black-and-red visual identity",
+          "modern typography",
+          "immersive imagery",
+          "and structured layouts. It showcases AI-powered website generation",
+          "customizable templates",
+          "design assistance",
+          "content creation",
+          "and publishing tools through an engaging digital experience.  The overall design focuses on presenting AI capabilities clearly while creating a professional and intuitive platform experience for creators",
+          "startups",
+          "and businesses.  Key Features  Modern dark-themed SaaS website design  Bold black-and-red visual identity  AI-powered website generation  AI copywriting and design assistance  Customizable website templates  Visual website editor  Responsive design capabilities  One-click website publishing  Step-by-step platform workflow  Community showcase and testimonials  FAQ section and consultation CTA  Modern feature cards and interactive-style elements  UI/UX Design · SaaS Website Design · AI Integration · Dark Theme · Visual Hierarchy · Modern Typography · Web Design"
+        ],
+        "technologies": [],
+        "liveUrl": "",
+        "githubUrl": "",
+        "client": "",
+        "date": "",
+        "featured": false,
+        "published": true,
+        "order": 3
       }
     ]
   },
