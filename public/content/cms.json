@@ -233,7 +233,11 @@
         "type": "UI Mockup",
         "image": "/images/travixo-ai-travel-planning-showcase-1795353857461.png",
         "imageAlt": "Accessories Website UI",
-        "gallery": [],
+        "gallery": [
+          "/images/poster-dream.png",
+          "/images/poster-dream.png",
+          "/images/poster-dream.png"
+        ],
         "tags": [
           "Figma",
           "Wireframe",
