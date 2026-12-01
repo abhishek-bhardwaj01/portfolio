@@ -35,18 +35,24 @@ function skillAccent(name: string, fallback?: string): string {
 
 
 function ProjectModal({ project, onClose }: { project: ProjectItem; onClose: () => void }) {
+  const images = [project.image, ...(project.gallery || [])].filter(Boolean) as string[];
+  const [activeIdx, setActiveIdx] = useState(0);
+  const activeSrc = images[activeIdx] || project.image;
+
   useEffect(() => {
     const prev = document.body.style.overflow;
     document.body.style.overflow = "hidden";
     const onKey = (e: KeyboardEvent) => {
       if (e.key === "Escape") onClose();
+      if (e.key === "ArrowRight" && images.length > 1) setActiveIdx((i) => (i + 1) % images.length);
+      if (e.key === "ArrowLeft" && images.length > 1) setActiveIdx((i) => (i - 1 + images.length) % images.length);
     };
     window.addEventListener("keydown", onKey);
     return () => {
       document.body.style.overflow = prev;
       window.removeEventListener("keydown", onKey);
     };
-  }, [onClose]);
+  }, [onClose, images.length]);
 
   return (
     <div className="fixed inset-0 z-[70] flex items-start justify-center overflow-y-auto bg-black/70 p-4 pt-16 backdrop-blur-sm" onClick={onClose}>
@@ -60,9 +66,26 @@ function ProjectModal({ project, onClose }: { project: ProjectItem; onClose: () 
             <IconClose size={16} />
           </button>
         </div>
-        <div className="overflow-hidden rounded-2xl">
-          <img src={project.image} alt={project.imageAlt || project.title} className="aspect-[16/10] w-full object-cover" />
+        <div className="overflow-hidden rounded-2xl bg-black/40">
+          <img src={activeSrc} alt={project.imageAlt || project.title} className="aspect-[16/10] w-full object-contain" />
         </div>
+        {images.length > 1 && (
+          <div className="mt-3 flex gap-2 overflow-x-auto pb-1">
+            {images.map((src, i) => (
+              <button
+                key={src + i}
+                type="button"
+                onClick={() => setActiveIdx(i)}
+                className={cn(
+                  "h-16 w-24 shrink-0 overflow-hidden rounded-lg border-2 transition",
+                  i === activeIdx ? "border-[#8b7cff]" : "border-transparent opacity-70 hover:opacity-100"
+                )}
+              >
+                <img src={src} alt="" className="h-full w-full object-contain bg-black/40" />
+              </button>
+            ))}
+          </div>
+        )}
         <p className="mt-5 whitespace-pre-wrap text-[15px] leading-relaxed text-white/70">{project.fullDescription || project.shortDescription}</p>
         {project.tags.length > 0 && (
           <div className="mt-4 flex flex-wrap gap-2">
@@ -380,8 +403,8 @@ export default function App() {
             <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
               {projects.map((p) => (
                 <div key={p.id} role="button" tabIndex={0} onClick={() => setSelectedProject(p)} onKeyDown={(e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); setSelectedProject(p); } }} className="group cursor-pointer overflow-hidden rounded-2xl border border-white/8 bg-[#0c1018] transition hover:border-[#8b7cff]/30">
-                  <div className="aspect-[4/3] overflow-hidden">
-                    <img src={p.image} alt={p.imageAlt || p.title} className="h-full w-full object-cover transition duration-500 group-hover:scale-105" />
+                  <div className="aspect-[5/3] overflow-hidden bg-black/30">
+                    <img src={p.image} alt={p.imageAlt || p.title} className="h-full w-full object-contain transition duration-500 group-hover:scale-105" />
                   </div>
                   <div className="p-4">
                     <h3 className="text-[15px] font-semibold text-white">{p.title}</h3>
@@ -399,9 +422,9 @@ export default function App() {
               ))}
             </div>
             {hasMore && (
-              <div className="mt-10 flex justify-center">
-                <button onClick={() => setVisibleCount((c) => c + 4)} className="inline-flex items-center gap-2 rounded-full border border-white/15 px-6 py-2.5 text-[13px] font-medium text-white/80 transition hover:border-[#8b7cff]/50 hover:text-white">
-                  Load More
+              <div className="mt-10 text-center">
+                <button onClick={() => setVisibleCount((c) => c + 8)} className="rounded-full border border-white/15 px-6 py-2.5 text-[13px] font-medium text-white/70 transition hover:border-white/30 hover:text-white">
+                  Load more
                 </button>
               </div>
             )}
@@ -410,41 +433,22 @@ export default function App() {
           </div>
         </section>
       )}
-      {selectedProject && <ProjectModal project={selectedProject} onClose={() => setSelectedProject(null)} />}
-      {cms.skills.enabled && (
+      {cms.skills.enabled && skills.length > 0 && (
         <section id="skills" className="border-t border-white/6 py-20">
           <div className="mx-auto max-w-[1280px] px-5 lg:px-8">
             <p className="text-[12px] font-semibold tracking-[0.2em] text-[#8b7cff]">{cms.skills.badge}</p>
             <h2 className="mt-2 text-[32px] font-bold text-white sm:text-[40px]">{cms.skills.heading}</h2>
-            <div className="mt-12 grid grid-cols-2 gap-4 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-4">
-              {skills.map((t) => {
-                const accent = skillAccent(t.name, t.color);
-                const iconId = skillIconId(t.name);
+            <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              {skills.map((s) => {
+                const accent = skillAccent(s.name, s.color);
+                const icon = skillIconId(s.name);
                 return (
-                  <div
-                    key={t.id}
-                    className="group relative overflow-hidden rounded-2xl border border-white/8 bg-gradient-to-b from-[#121826] to-[#0c1018] p-5 transition duration-300 hover:-translate-y-1 hover:border-white/20 hover:shadow-[0_12px_40px_-12px_rgba(139,124,255,0.35)]"
-                  >
-                    <div
-                      className="pointer-events-none absolute -right-6 -top-6 h-24 w-24 rounded-full opacity-20 blur-2xl transition group-hover:opacity-40"
-                      style={{ background: accent }}
-                    />
-                    <div className="relative flex items-center gap-4">
-                      <div
-                        className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl border border-white/10 bg-black/40 shadow-inner"
-                        style={{ boxShadow: `inset 0 0 0 1px ${accent}22` }}
-                      >
-                        {iconId ? (
-                          <ToolIcon id={iconId} />
-                        ) : (
-                          <span className="text-[15px] font-bold" style={{ color: accent }}>
-                            {t.name.slice(0, 2)}
-                          </span>
-                        )}
-                      </div>
-                      <div className="min-w-0">
-                        <p className="truncate text-[15px] font-semibold text-white">{t.name}</p>
-                        <p className="mt-0.5 text-[12px] text-white/40">{t.category || "Tool"}</p>
+                  <div key={s.id} className="group rounded-2xl border border-white/8 bg-[#0c1018] p-5 transition hover:border-white/15">
+                    <div className="flex items-center gap-3">
+                      {icon ? <ToolIcon id={icon} size={28} /> : <span className="flex h-7 w-7 items-center justify-center rounded-lg text-[11px] font-bold" style={{ background: accent + "22", color: accent }}>{s.name.slice(0, 2).toUpperCase()}</span>}
+                      <div>
+                        <p className="text-[15px] font-semibold text-white">{s.name}</p>
+                        <p className="text-[12px] text-white/45">{s.category}</p>
                       </div>
                     </div>
                     <div className="mt-4 h-1 w-full overflow-hidden rounded-full bg-white/5">
@@ -497,72 +501,44 @@ export default function App() {
       )}
       {cms.contact.enabled && (
         <section id="contact" className="border-t border-white/6 py-20">
-          <div className="mx-auto grid max-w-[1280px] gap-10 px-5 lg:grid-cols-2 lg:px-8">
-            <div>
-              <p className="text-[12px] font-semibold tracking-[0.2em] text-[#8b7cff]">{cms.contact.badge}</p>
-              <h2 className="mt-2 text-[32px] font-bold text-white sm:text-[40px]">
-                {cms.contact.heading} <span className="text-[#8b7cff]">{cms.contact.headingHighlight}</span>
-              </h2>
-              <p className="mt-4 max-w-md text-[15px] text-white/55">{cms.contact.description}</p>
-              <div className="mt-8 space-y-4">
-                <div className="flex items-center gap-3">
-                  <span className="flex h-10 w-10 items-center justify-center rounded-full border border-white/10"><IconMail size={16} /></span>
-                  <div>
-                    <p className="text-[12px] text-white/40">Email</p>
-                    <p className="text-[14px] text-white/80">{cms.site.email}</p>
-                  </div>
-                </div>
-                <div className="flex items-center gap-3">
-                  <span className="flex h-10 w-10 items-center justify-center rounded-full border border-white/10"><IconPhone size={16} /></span>
-                  <div>
-                    <p className="text-[12px] text-white/40">Phone</p>
-                    <p className="text-[14px] text-white/80">{cms.site.phone}</p>
-                  </div>
-                </div>
-                <div className="flex items-center gap-3">
-                  <span className="flex h-10 w-10 items-center justify-center rounded-full border border-white/10"><IconPin size={16} /></span>
-                  <div>
-                    <p className="text-[12px] text-white/40">Location</p>
-                    <p className="text-[14px] text-white/80">{cms.site.location}</p>
-                  </div>
-                </div>
+          <div className="mx-auto max-w-[1280px] px-5 lg:px-8">
+            <div className="grid gap-10 lg:grid-cols-2">
+              <div>
+                <p className="text-[12px] font-semibold tracking-[0.2em] text-[#8b7cff]">{cms.contact.badge}</p>
+                <h2 className="mt-2 text-[32px] font-bold text-white sm:text-[40px]">
+                  {cms.contact.heading} <span className="text-[#8b7cff]">{cms.contact.headingHighlight}</span>
+                </h2>
+                <p className="mt-4 text-[15px] leading-relaxed text-white/55">{cms.contact.description}</p>
               </div>
-            </div>
-            <div className="rounded-2xl border border-white/8 bg-[#0c1018] p-6">
-              {status === "sent" ? (
-                <div className="flex h-full min-h-[260px] flex-col items-center justify-center text-center">
-                  <p className="text-lg font-semibold text-white">{cms.contact.successMessage}</p>
-                  <button onClick={() => setStatus("idle")} className="mt-6 text-[13px] text-[#8b7cff] hover:text-white">Send another</button>
+              <form onSubmit={submit} className="space-y-4 rounded-2xl border border-white/8 bg-[#0c1018] p-6">
+                <div>
+                  <label className="mb-1.5 block text-[12px] text-white/50">{cms.contact.formNameLabel}</label>
+                  <input required value={form.name} onChange={(e) => setForm((f) => ({ ...f, name: e.target.value }))} className="w-full rounded-xl border border-white/10 bg-[#080b12] px-4 py-3 text-[14px] text-white outline-none focus:border-[#8b7cff]" />
                 </div>
-              ) : (
-                <form onSubmit={submit} className="space-y-4">
-                  <div>
-                    <label className="mb-1.5 block text-[12px] text-white/50">{cms.contact.formNameLabel}</label>
-                    <input required value={form.name} onChange={(e) => setForm({ ...form, name: e.target.value })} className="w-full rounded-xl border border-white/10 bg-[#06080f] px-4 py-3 text-[14px] text-white outline-none focus:border-[#8b7cff]" />
-                  </div>
-                  <div>
-                    <label className="mb-1.5 block text-[12px] text-white/50">{cms.contact.formEmailLabel}</label>
-                    <input required type="email" value={form.email} onChange={(e) => setForm({ ...form, email: e.target.value })} className="w-full rounded-xl border border-white/10 bg-[#06080f] px-4 py-3 text-[14px] text-white outline-none focus:border-[#8b7cff]" />
-                  </div>
-                  <div>
-                    <label className="mb-1.5 block text-[12px] text-white/50">{cms.contact.formMessageLabel}</label>
-                    <textarea required rows={4} value={form.message} onChange={(e) => setForm({ ...form, message: e.target.value })} className="w-full rounded-xl border border-white/10 bg-[#06080f] px-4 py-3 text-[14px] text-white outline-none focus:border-[#8b7cff]" />
-                  </div>
-                  {status === "error" && (
-                    <p className="text-[13px] text-red-400">{cms.contact.errorMessage || "Something went wrong. Please try again."}</p>
-                  )}
-                  <button type="submit" disabled={status === "sending"} className="w-full rounded-full bg-[#8b7cff] py-3 text-[14px] font-semibold text-white transition hover:bg-[#7a6bef] disabled:opacity-60">
-                    {status === "sending" ? "Sending..." : cms.contact.submitText}
-                  </button>
-                </form>
-              )}
+                <div>
+                  <label className="mb-1.5 block text-[12px] text-white/50">{cms.contact.formEmailLabel}</label>
+                  <input required type="email" value={form.email} onChange={(e) => setForm((f) => ({ ...f, email: e.target.value }))} className="w-full rounded-xl border border-white/10 bg-[#080b12] px-4 py-3 text-[14px] text-white outline-none focus:border-[#8b7cff]" />
+                </div>
+                <div>
+                  <label className="mb-1.5 block text-[12px] text-white/50">{cms.contact.formMessageLabel}</label>
+                  <textarea required rows={4} value={form.message} onChange={(e) => setForm((f) => ({ ...f, message: e.target.value }))} className="w-full resize-none rounded-xl border border-white/10 bg-[#080b12] px-4 py-3 text-[14px] text-white outline-none focus:border-[#8b7cff]" />
+                </div>
+                <button type="submit" disabled={status === "sending"} className="w-full rounded-full bg-[#8b7cff] py-3 text-[14px] font-semibold text-white transition hover:bg-[#7a6bef] disabled:opacity-60">
+                  {status === "sending" ? "Sending..." : status === "sent" ? "Sent!" : cms.contact.submitText}
+                </button>
+                {status === "sent" && <p className="text-center text-[13px] text-emerald-400">{cms.contact.successMessage}</p>}
+                {status === "error" && <p className="text-center text-[13px] text-red-400">{cms.contact.errorMessage}</p>}
+              </form>
             </div>
           </div>
         </section>
       )}
       {cms.footer.enabled && (
-        <footer className="border-t border-white/6 py-8 text-center text-sm text-white/40">{copyright}</footer>
+        <footer className="border-t border-white/6 py-8">
+          <div className="mx-auto max-w-[1280px] px-5 text-center text-[13px] text-white/40 lg:px-8">{copyright}</div>
+        </footer>
       )}
+      {selectedProject && <ProjectModal project={selectedProject} onClose={() => setSelectedProject(null)} />}
     </div>
   );
 }
