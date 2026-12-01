@@ -218,147 +218,27 @@
     ],
     "items": [
       {
-        "id": "p1",
+        "id": "p1796145871318",
         "title": "Syntrix – Digital Agency Website Design",
-        "shortDescription": "UI Mockup",
+        "shortDescription": "",
         "fullDescription": "Syntrix is a modern digital agency website concept designed to showcase professional services, technical expertise, and business capabilities through a clean and engaging interface.\n\nThe website combines a professional navy-blue and white visual identity, structured layouts, modern typography, and interactive-looking UI elements to create a strong digital presence. It features dedicated sections for company information, services, technologies, client testimonials, industry solutions, blogs, and contact information.\n\nThe overall design focuses on presenting information clearly, building trust, and creating a smooth user experience.\n\nKey Features\n\n- Modern and responsive website layout\n- Clean navy-blue and white color scheme\n- Professional typography and visual hierarchy\n- Interactive-style navigation and CTA buttons\n- Dedicated service showcase cards\n- Technology stack integration display\n- Client testimonials and industry solutions\n- Blog and FAQ sections\n- Newsletter subscription and contact area\n- Consistent branding and user-friendly interface\n\nUI/UX Design · Website Design · Visual Hierarchy · Modern Typography · Component-Based Layout · Brand Consistency",
         "category": "uiux",
-        "type": "uiux",
-        "image": "/images/syntrix-digital-agency-showcase-1796141178283.png",
-        "imageAlt": "Accessories Website UI",
+        "type": "",
+        "image": "/images/syntrix-digital-agency-showcase-1-1796145888410.png",
+        "imageAlt": "",
         "gallery": [
           "/images/image-4-1796141113567.png",
-          "/images/image-3-1796141102534.png",
-          "/images/image-1-1796141092516.png"
+          "/images/image-3-1796141102534.png"
         ],
-        "tags": [
-          "Figma",
-          "Wireframe",
-          "UI"
-        ],
-        "technologies": [
-          "Figma"
-        ],
+        "tags": [],
+        "technologies": [],
         "liveUrl": "",
         "githubUrl": "",
         "client": "",
         "date": "",
-        "featured": true,
+        "featured": false,
         "published": true,
         "order": 0
-      },
-      {
-        "id": "p2",
-        "title": "Social Media Campaign",
-        "shortDescription": "Campaign",
-        "fullDescription": "Designed Instagram and Facebook post templates, videos and gifs for real brands.",
-        "category": "content",
-        "type": "Campaign",
-        "image": "/images/content-impact.png",
-        "imageAlt": "Social Media Campaign",
-        "gallery": [],
-        "tags": [
-          "Canva",
-          "Figma",
-          "CapCut"
-        ],
-        "technologies": [
-          "Canva",
-          "CapCut"
-        ],
-        "liveUrl": "",
-        "githubUrl": "",
-        "client": "",
-        "date": "",
-        "featured": true,
-        "published": true,
-        "order": 1
-      },
-      {
-        "id": "p3",
-        "title": "Brand Identity",
-        "shortDescription": "Branding",
-        "fullDescription": "Developed branding elements (logo, business card, letterhead) for companies.",
-        "category": "Graphic",
-        "type": "Branding",
-        "image": "/images/poster-brand.png",
-        "imageAlt": "Brand Identity",
-        "gallery": [],
-        "tags": [
-          "Logo",
-          "Stationery",
-          "Illustrator"
-        ],
-        "technologies": [
-          "Illustrator"
-        ],
-        "liveUrl": "",
-        "githubUrl": "",
-        "client": "",
-        "date": "",
-        "featured": true,
-        "published": true,
-        "order": 2
-      },
-      {
-        "id": "p1796144182063",
-        "title": "Astrobit – Astrology & Horoscope Website Design",
-        "shortDescription": "",
-        "fullDescription": "",
-        "category": "uiux",
-        "type": "",
-        "image": "/images/astrobit-cosmic-website-design-1796144235014.png",
-        "imageAlt": "",
-        "gallery": [],
-        "tags": [],
-        "technologies": [],
-        "liveUrl": "",
-        "githubUrl": "",
-        "client": "",
-        "date": "",
-        "featured": false,
-        "published": true,
-        "order": 3
-      },
-      {
-        "id": "p1796145608301",
-        "title": "new",
-        "shortDescription": "",
-        "fullDescription": "",
-        "category": "content",
-        "type": "",
-        "image": "",
-        "imageAlt": "",
-        "gallery": [],
-        "tags": [],
-        "technologies": [],
-        "liveUrl": "",
-        "githubUrl": "",
-        "client": "",
-        "date": "",
-        "featured": false,
-        "published": true,
-        "order": 4
-      },
-      {
-        "id": "p1796145740857",
-        "title": "New project",
-        "shortDescription": "",
-        "fullDescription": "",
-        "category": "uiux",
-        "type": "",
-        "image": "",
-        "imageAlt": "",
-        "gallery": [],
-        "tags": [],
-        "technologies": [],
-        "liveUrl": "",
-        "githubUrl": "",
-        "client": "",
-        "date": "",
-        "featured": false,
-        "published": true,
-        "order": 5
       }
     ]
   },
