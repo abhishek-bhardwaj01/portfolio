@@ -210,7 +210,7 @@
       },
       {
         "id": "content",
-        "label": "Social Media Content",
+        "label": "Social Media Campaign",
         "slug": "content",
         "order": 4,
         "enabled": true
@@ -339,6 +339,26 @@
         "featured": false,
         "published": true,
         "order": 4
+      },
+      {
+        "id": "p1796145740857",
+        "title": "New project",
+        "shortDescription": "",
+        "fullDescription": "",
+        "category": "uiux",
+        "type": "",
+        "image": "",
+        "imageAlt": "",
+        "gallery": [],
+        "tags": [],
+        "technologies": [],
+        "liveUrl": "",
+        "githubUrl": "",
+        "client": "",
+        "date": "",
+        "featured": false,
+        "published": true,
+        "order": 5
       }
     ]
   },
