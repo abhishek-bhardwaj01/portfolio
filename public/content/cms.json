@@ -207,13 +207,6 @@
         "slug": "content",
         "order": 4,
         "enabled": true
-      },
-      {
-        "id": "cat1796146357870",
-        "label": "Social Media Campaign",
-        "slug": "new-category",
-        "order": 4,
-        "enabled": true
       }
     ],
     "items": [
