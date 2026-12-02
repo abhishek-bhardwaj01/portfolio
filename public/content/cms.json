@@ -451,6 +451,28 @@
         "featured": false,
         "published": true,
         "order": 8
+      },
+      {
+        "id": "p1796231405976",
+        "title": "Medzo – Medicine Delivery App UI/UX Design",
+        "shortDescription": "",
+        "fullDescription": "# Medzo – Medicine Delivery App UI/UX Design\n\nMedzo is a modern medicine delivery application designed to make healthcare shopping simple, convenient, and accessible. The platform allows users to explore medicines, browse healthcare categories, discover exclusive offers, and shop for healthcare essentials through a seamless mobile experience.\n\nThe design features a clean blue-and-white interface, intuitive navigation, well-organized product listings, and a user-friendly dashboard. The visual identity focuses on trust, simplicity, and accessibility, creating a smooth shopping experience for everyday healthcare needs.\n\n### Key Features\n- Modern splash screen and app branding\n- Personalized user dashboard\n- Medicine and healthcare product search\n- Organized product categories\n- Exclusive deals and promotional banners\n- Product listings with ratings and pricing\n- Simple bottom navigation\n\n",
+        "category": "content",
+        "type": "",
+        "image": "/images/medzo-medicine-delivery-showcase-1796231430346.png",
+        "imageAlt": "",
+        "gallery": [],
+        "tags": [
+          "UI/UX Design · Mobile App Design · Healthcare App · E-commerce UI · Wireframing · Visual Design · Figma"
+        ],
+        "technologies": [],
+        "liveUrl": "",
+        "githubUrl": "",
+        "client": "",
+        "date": "",
+        "featured": false,
+        "published": true,
+        "order": 9
       }
     ]
   },
