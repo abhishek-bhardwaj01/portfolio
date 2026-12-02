@@ -529,7 +529,7 @@
       {
         "id": "sk1",
         "name": "Figma",
-        "category": "Design",
+        "category": "Design, Social Media",
         "color": "#A259FF",
         "icon": "",
         "enabled": true,
@@ -538,7 +538,7 @@
       {
         "id": "sk2",
         "name": "Photoshop",
-        "category": "Design",
+        "category": "Design, Social Media",
         "color": "#31A8FF",
         "icon": "",
         "enabled": true,
@@ -547,7 +547,7 @@
       {
         "id": "sk3",
         "name": "Illustrator",
-        "category": "Design",
+        "category": "Design, Social Media",
         "color": "#FF9A00",
         "icon": "",
         "enabled": true,
@@ -556,7 +556,7 @@
       {
         "id": "sk4",
         "name": "Premiere Pro",
-        "category": "Video",
+        "category": "Video, Social Media",
         "color": "#9999FF",
         "icon": "",
         "enabled": true,
@@ -565,7 +565,7 @@
       {
         "id": "sk5",
         "name": "Canva",
-        "category": "Design",
+        "category": "Graphics, Social Media",
         "color": "#00C4CC",
         "icon": "",
         "enabled": true,
@@ -574,11 +574,38 @@
       {
         "id": "sk6",
         "name": "CapCut",
-        "category": "Video",
+        "category": "Video, Social Media",
         "color": "#000000",
         "icon": "",
         "enabled": true,
         "order": 5
+      },
+      {
+        "id": "sk1796234732503",
+        "name": "Emergent",
+        "category": "Design",
+        "color": "#8b7cff",
+        "icon": "",
+        "enabled": true,
+        "order": 6
+      },
+      {
+        "id": "sk1796234744042",
+        "name": "Lovable",
+        "category": "Design",
+        "color": "#8b7cff",
+        "icon": "",
+        "enabled": true,
+        "order": 7
+      },
+      {
+        "id": "sk1796234763665",
+        "name": "AI Tools",
+        "category": "Design, Video, Graphics",
+        "color": "#8b7cff",
+        "icon": "",
+        "enabled": true,
+        "order": 8
       }
     ]
   },
