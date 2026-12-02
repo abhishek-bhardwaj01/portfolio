@@ -473,6 +473,32 @@
         "featured": false,
         "published": true,
         "order": 9
+      },
+      {
+        "id": "p1796231935066",
+        "title": "Heartly – Dating & Matchmaking App",
+        "shortDescription": "",
+        "fullDescription": "Heartly is a modern dating application designed to help people discover meaningful connections, explore profiles, and build relationships through an engaging mobile experience. The platform allows users to browse potential matches, swipe to discover connections, view matched profiles, and connect with like-minded people through a seamless interface.\n\nThe design features a bold burgundy-and-pink color palette, elegant typography, visually engaging profile cards, and intuitive navigation. The visual identity focuses on romance, simplicity, and user engagement, creating an attractive and enjoyable dating experience.\n\nKey Features\n\nModern splash screen and app branding\n\nInteractive onboarding experience\n\nSwipe-based profile discovery\n\nMatch listing and profile cards\n\nPersonalized user profiles\n\nIntuitive navigation and messaging access\n\nModern and visually engaging UI\n\n",
+        "category": "content",
+        "type": "",
+        "image": "/images/heartly-find-your-match-1796231965296.png",
+        "imageAlt": "",
+        "gallery": [
+          "/images/login-signup-page-1796231995085.png",
+          "/images/home-1796232014075.png",
+          "/images/messages-1796232063076.png"
+        ],
+        "tags": [
+          "UI/UX Design · Mobile App Design · Dating App · Social Networking UI · Onboarding Design · Visual Design · Figma"
+        ],
+        "technologies": [],
+        "liveUrl": "",
+        "githubUrl": "",
+        "client": "",
+        "date": "",
+        "featured": false,
+        "published": true,
+        "order": 10
       }
     ]
   },
