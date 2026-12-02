@@ -492,6 +492,31 @@
         "featured": false,
         "published": true,
         "order": 10
+      },
+      {
+        "id": "p1796233956855",
+        "title": "CleanKart – Laundry & Dry Cleaning App UI/UX Design",
+        "shortDescription": "",
+        "fullDescription": "CleanKart is a modern laundry and dry-cleaning service application designed to make clothing care simple, convenient, and accessible. The platform allows users to explore laundry services, schedule doorstep pickups, discover special offers, and manage their clothing care needs through a seamless mobile experience.\n\nThe design features a fresh blue-and-white interface, intuitive navigation, well-organized service categories, and a user-friendly dashboard. The visual identity focuses on cleanliness, convenience, and reliability, creating a smooth experience for everyday laundry and garment care services.\nKey Features\n- Modern splash screen and app branding\n- Personalized user dashboard\n- Laundry and dry-cleaning service categories\n- Service search and filter options\n- Promotional banners and special offers\n- Doorstep pickup and delivery concept\n- Referral and invite friends section\n- Simple bottom navigation\n",
+        "category": "content",
+        "type": "",
+        "image": "/images/cleankart-laundry-app-promo-banner-1796234037936.png",
+        "imageAlt": "",
+        "gallery": [
+          "/images/onboarding-1-1796234071366.png",
+          "/images/items-1796234085208.png"
+        ],
+        "tags": [
+          "UI/UX Design · Mobile App Design · Laundry Service App · On-Demand Service App · Wireframing · Visual Design · Figma"
+        ],
+        "technologies": [],
+        "liveUrl": "",
+        "githubUrl": "",
+        "client": "",
+        "date": "",
+        "featured": false,
+        "published": true,
+        "order": 11
       }
     ]
   },
