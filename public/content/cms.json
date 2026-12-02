@@ -196,7 +196,7 @@
       },
       {
         "id": "uiux",
-        "label": "UI/UX",
+        "label": "UI/UX Web",
         "slug": "uiux",
         "order": 1,
         "enabled": true
