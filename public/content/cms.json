@@ -221,6 +221,13 @@
         "slug": "new-category",
         "order": 4,
         "enabled": true
+      },
+      {
+        "id": "cat1796229645214",
+        "label": "New Category",
+        "slug": "new-category",
+        "order": 5,
+        "enabled": true
       }
     ],
     "items": [
@@ -379,6 +386,32 @@
         "featured": false,
         "published": true,
         "order": 5
+      },
+      {
+        "id": "p1796229648450",
+        "title": "Clinixy – Healthcare & Medical Services Website Design",
+        "shortDescription": "",
+        "fullDescription": "Clinixy is a modern healthcare website concept designed to simplify access to medical services through a seamless digital healthcare experience. It provides a centralized platform for users to explore doctors, book appointments, schedule lab tests, and access medical reports.\n\nThe website features a fresh turquoise-and-white visual identity, clean typography, soft gradients, and a professional healthcare-focused layout. Its design combines approachable visuals with intuitive navigation to create a trustworthy and user-friendly experience.\n\nThe overall design focuses on making healthcare services more accessible, convenient, and digitally connected.\n\nKey Features\n\nModern healthcare website design\n\nClean turquoise-and-white color palette\n\nProfessional medical-themed hero section\n\nDoctor discovery and appointment booking navigation\n\nLab test scheduling interface\n\nMedical reports access section\n\nDedicated healthcare services navigation\n\nProminent appointment booking CTA\n\nPatient trust and rating highlights\n\nClean typography and visual hierarchy\n\nUser-friendly navigation and responsive layout\n\n",
+        "category": "uiux",
+        "type": "",
+        "image": "/images/clinixy-digital-healthcare-platform-1796229727698.png",
+        "imageAlt": "",
+        "gallery": [
+          "/images/screenshot-19-1796229896853.png",
+          "/images/screenshot-22-1796229908852.png",
+          "/images/screenshot-23-1796229917641.png"
+        ],
+        "tags": [
+          "UI/UX Design · Healthcare Website Design · Medical Platform · Website Design · Visual Hierarchy · Modern Typography · Responsive Layout"
+        ],
+        "technologies": [],
+        "liveUrl": "",
+        "githubUrl": "",
+        "client": "",
+        "date": "",
+        "featured": false,
+        "published": true,
+        "order": 6
       }
     ]
   },
