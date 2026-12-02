@@ -415,9 +415,9 @@
       },
       {
         "id": "p1796230265638",
-        "title": "New project",
+        "title": "RegalRoots – Real Estate Website Design",
         "shortDescription": "",
-        "fullDescription": "",
+        "fullDescription": "RegalRoots is a modern real estate website concept designed to help users discover properties and find their ideal homes through a simple and convenient digital experience.\n\nThe website features a clean white interface with coral-red accents, professional typography, and high-quality property imagery. Its design highlights residential properties through an immersive hero section, intuitive navigation, property search filters, and clear consultation options.\n\nThe overall design focuses on making property discovery easier while creating a professional and trustworthy real estate experience.\n\n### Key Features\n\n- Modern real estate website design\n- Clean white and coral-red color palette\n- High-quality residential property imagery\n- Attractive property showcase hero section\n- Property search and filtering interface\n- Property type and budget selection\n- Location-based property search\n- Consultation and contact CTA buttons\n- Clean navigation and structured layout\n- User-friendly interface and responsive design\n\n",
         "category": "uiux",
         "type": "",
         "image": "/images/regalroots-modern-property-platform-bann-1796230316060.png",
@@ -427,7 +427,9 @@
           "/images/screenshot-26-1796230360041.png",
           "/images/screenshot-27-1796230378687.png"
         ],
-        "tags": [],
+        "tags": [
+          "UI/UX Design · Real Estate Website Design · Property Search Interface · Website Design · Visual Hierarchy · Modern Typography · Responsive Layout"
+        ],
         "technologies": [],
         "liveUrl": "",
         "githubUrl": "",
