@@ -214,20 +214,6 @@
         "slug": "new-category",
         "order": 4,
         "enabled": true
-      },
-      {
-        "id": "cat1796228950085",
-        "label": "New Category",
-        "slug": "new-category",
-        "order": 4,
-        "enabled": true
-      },
-      {
-        "id": "cat1796229645214",
-        "label": "New Category",
-        "slug": "new-category",
-        "order": 5,
-        "enabled": true
       }
     ],
     "items": [
@@ -438,6 +424,33 @@
         "featured": false,
         "published": true,
         "order": 7
+      },
+      {
+        "id": "p1796231011187",
+        "title": "FitFlex – Fitness & Workout Mobile App UI Design",
+        "shortDescription": "",
+        "fullDescription": "FitFlex is a modern fitness mobile app concept designed to help users manage their workouts, track fitness activities, and stay motivated throughout their fitness journey.\n\nThe app features a sleek navy-blue and dark-themed visual identity, complemented by light-blue accents, clean typography, and immersive fitness imagery. Its interface focuses on delivering a personalized workout experience through an organized dashboard, workout categories, training programs, and a streamlined login experience.\n\nThe overall design focuses on making fitness management intuitive, engaging, and accessible while encouraging users to maintain consistent workout routines.\n\n### Key Features\n\n- Modern fitness mobile app interface\n- Premium navy-blue and dark visual theme\n- Personalized workout dashboard\n- Daily workout plans and progress indicators\n- Popular workout categories\n- Fitness courses and gym discovery\n- Beginner and intermediate training programs\n- User onboarding and login/signup screens\n- Social login integration concept\n- Bottom navigation for easy app access\n- Fitness-focused imagery and visual hierarchy\n\n",
+        "category": "content",
+        "type": "",
+        "image": "/images/fitflex-complete-fitness-companion-1796231031752.png",
+        "imageAlt": "",
+        "gallery": [
+          "/images/onboarding-1-1796231075491.png",
+          "/images/home-1796231085631.png",
+          "/images/progress-1796231100995.png",
+          "/images/play-1796231114813.png"
+        ],
+        "tags": [
+          "UI/UX Design · Mobile App Design · Fitness App · Dashboard UI · User Onboarding · Dark UI · Mobile Interface Design · Visual Hierarchy"
+        ],
+        "technologies": [],
+        "liveUrl": "",
+        "githubUrl": "",
+        "client": "",
+        "date": "",
+        "featured": false,
+        "published": true,
+        "order": 8
       }
     ]
   },
