@@ -134,29 +134,29 @@
   "stats": [
     {
       "id": "st1",
-      "value": "15+",
+      "value": "30+",
       "label": "Projects Completed",
       "enabled": true,
       "order": 0
     },
     {
       "id": "st2",
-      "value": "10+",
-      "label": "Happy Clients",
+      "value": "1.5+ Year",
+      "label": "Design Experience",
       "enabled": true,
       "order": 1
     },
     {
       "id": "st3",
-      "value": "1+",
-      "label": "Years Experience",
+      "value": "5+",
+      "label": "Creative Skills",
       "enabled": true,
       "order": 2
     },
     {
       "id": "st4",
       "value": "100%",
-      "label": "Client Satisfaction",
+      "label": "Creative Commitment",
       "enabled": true,
       "order": 3
     }
@@ -690,5 +690,5 @@
     "showSocials": false,
     "enabled": true
   },
-  "statsEnabled": false
+  "statsEnabled": true
 }
