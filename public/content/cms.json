@@ -412,6 +412,30 @@
         "featured": false,
         "published": true,
         "order": 6
+      },
+      {
+        "id": "p1796230265638",
+        "title": "New project",
+        "shortDescription": "",
+        "fullDescription": "",
+        "category": "uiux",
+        "type": "",
+        "image": "/images/regalroots-modern-property-platform-bann-1796230316060.png",
+        "imageAlt": "",
+        "gallery": [
+          "/images/screenshot-25-1796230345158.png",
+          "/images/screenshot-26-1796230360041.png",
+          "/images/screenshot-27-1796230378687.png"
+        ],
+        "tags": [],
+        "technologies": [],
+        "liveUrl": "",
+        "githubUrl": "",
+        "client": "",
+        "date": "",
+        "featured": false,
+        "published": true,
+        "order": 7
       }
     ]
   },
