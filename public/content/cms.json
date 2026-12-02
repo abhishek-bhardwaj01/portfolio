@@ -671,5 +671,5 @@
     "showSocials": false,
     "enabled": true
   },
-  "statsEnabled": true
+  "statsEnabled": false
 }
